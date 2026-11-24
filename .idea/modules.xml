@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/111/111.iml" filepath="$PROJECT_DIR$/111/111.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Block4/Block4.iml" filepath="$PROJECT_DIR$/Block4/Block4.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Block5/Block5.iml" filepath="$PROJECT_DIR$/Block5/Block5.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Block6/Block6.iml" filepath="$PROJECT_DIR$/Block6/Block6.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Block6HomeWork/Block6HomeWork.iml" filepath="$PROJECT_DIR$/Block6HomeWork/Block6HomeWork.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Block7/Block7.iml" filepath="$PROJECT_DIR$/Block7/Block7.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Block7Homework/Block7Homework.iml" filepath="$PROJECT_DIR$/Block7Homework/Block7Homework.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Block8/Block8.iml" filepath="$PROJECT_DIR$/Block8/Block8.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/TestAutomation.iml" filepath="$PROJECT_DIR$/.idea/TestAutomation.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Block2/Testing.iml" filepath="$PROJECT_DIR$/Block2/Testing.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Block3/block3.iml" filepath="$PROJECT_DIR$/Block3/block3.iml" />
+      <module fileurl="file://$PROJECT_DIR$/objects/objects.iml" filepath="$PROJECT_DIR$/objects/objects.iml" />
+    </modules>
+  </component>
+</project>
