@@ -11,5 +11,6 @@ public class Mailn {
             System.out.println("Area: " + shape.area());
             System.out.println("Perimeter: " + shape.perimeter());
         }
+
     }
 }
