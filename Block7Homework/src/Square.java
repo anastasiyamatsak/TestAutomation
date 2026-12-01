@@ -14,4 +14,5 @@ public class Square extends Rectangle {
     public double perimeter() {
         return 4 * side;
     }
+
 }
