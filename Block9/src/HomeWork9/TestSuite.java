@@ -1,4 +1,4 @@
-package HomeWork;
+package HomeWork9;
 
 import java.util.ArrayList;
 import java.util.EnumMap;
@@ -66,13 +66,3 @@ public class TestSuite {
         System.out.println(suite.titlesOf(TestStatus.PASSED));  // [Algorithm, Login]
     }
 }
-
-
-
-
-
-
-
-
-
-

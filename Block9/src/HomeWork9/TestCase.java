@@ -1,4 +1,4 @@
-package HomeWork;
+package HomeWork9;
 
 public class TestCase {
     private String title;
@@ -17,11 +17,3 @@ public class TestCase {
         return title + " [" + status + "]";
     }
 }
-
-
-
-
-
-
-
-
