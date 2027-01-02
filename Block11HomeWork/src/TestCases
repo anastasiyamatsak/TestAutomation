@@ -1,0 +1,7 @@
+id	title	status	durationMs
+TC-1	Успешен вход	PASSED	120
+TC-2	Вход с грешна парола	FAILED	340
+TC-3	Изход от профила	PASSED	85
+TC-4	Търсене на продукт	PASSED	410
+TC-5	Добавяне в кошницата	FAILED	275
+TC-6	Плащане с карта	SKIPPED	0
